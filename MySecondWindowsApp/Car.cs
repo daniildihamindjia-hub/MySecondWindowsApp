@@ -1,12 +1,14 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace MySecondWindowsApp
+﻿namespace MySecondWindowsApp
 {
-    internal class Car
+    public class Car
     {
+        public string Nomer { get; set; }
+        public int Age { get; set; }
+
+        public Car(string nomer, int age)
+        {
+            Nomer = nomer;
+            Age = age;
+        }
     }
 }
